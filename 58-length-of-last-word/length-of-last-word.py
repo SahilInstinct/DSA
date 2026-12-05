@@ -1,13 +1,11 @@
 class Solution:
     def lengthOfLastWord(self, s: str) -> int:
-        i = len(s) - 1
-
-        while i>= 0 and s[i] == ' ':
-            i -= 1
-
-        sol = 0
-        while i>=0 and s[i] != ' ':
-            sol += 1
-            i -= 1
-
-        return sol
+        n = len(s) - 1
+        res = 0
+        while n >= 0 and s[n] == ' ':
+            n -= 1
+        
+        while n>=0 and s[n] != ' ':
+            res += 1
+            n -= 1
+        return res
